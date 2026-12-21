@@ -6,6 +6,6 @@
     "uat": "node scripts/uat_browser.mjs index.html"
   },
   "devDependencies": {
-    "playwright": "1.66.0"
+    "playwright": "1.66.1"
   }
 }
